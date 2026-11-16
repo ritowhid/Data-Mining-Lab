@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+"SVM (tuned, 20k-day subsample)",0.8026,0.5421,0.7815,0.6402,0.8781
+LinearSVC (all training days),0.7913,0.5244,0.7674,0.623,0.8681
+Logistic Regression,0.7901,0.5224,0.7708,0.6227,0.8682
+Decision Tree,0.775,0.4995,0.7424,0.5972,0.8426
+Naive Bayes,0.6607,0.3695,0.722,0.4888,0.7524

@@ -1,0 +1,6 @@
+min_support,itemsets (Apriori),itemsets (FP-Growth),Apriori time (s),FP-Growth time (s),same result
+0.3,19,19,0.028,0.353,True
+0.2,69,69,0.048,0.353,True
+0.1,218,218,0.118,0.408,True
+0.05,556,556,0.254,0.439,True
+0.03,939,939,0.333,0.481,True

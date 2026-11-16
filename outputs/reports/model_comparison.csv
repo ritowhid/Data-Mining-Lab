@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-score
+Logistic Regression,0.7901,0.5224,0.7708,0.6227
+Decision Tree,0.775,0.4995,0.7424,0.5972
+Naive Bayes,0.6607,0.3695,0.722,0.4888

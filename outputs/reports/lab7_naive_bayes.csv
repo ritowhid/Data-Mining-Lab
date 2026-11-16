@@ -1,0 +1,10 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+GaussianNB (project model),0.6607,0.3695,0.722,0.4888,0.7524
+MultinomialNB alpha=0.01 fit_prior=True,0.7885,0.5503,0.3218,0.4061,0.7564
+MultinomialNB alpha=0.01 fit_prior=False,0.6985,0.3997,0.6809,0.5037,0.7564
+MultinomialNB alpha=0.1 fit_prior=True,0.7885,0.5503,0.3218,0.4061,0.7564
+MultinomialNB alpha=0.1 fit_prior=False,0.6985,0.3997,0.6809,0.5037,0.7564
+MultinomialNB alpha=1.0 fit_prior=True,0.7885,0.5503,0.3216,0.4059,0.7564
+MultinomialNB alpha=1.0 fit_prior=False,0.6987,0.3998,0.6809,0.5038,0.7564
+MultinomialNB alpha=10.0 fit_prior=True,0.7884,0.55,0.32,0.4046,0.7567
+MultinomialNB alpha=10.0 fit_prior=False,0.6994,0.4006,0.6814,0.5046,0.7567

@@ -1,0 +1,4 @@
+Method,clusters,noise_%,silhouette,davies_bouldin (lower=better),rain-rate spread (max-min),needs k?
+K-Means (k=3),3,0.0,0.219,1.628,0.364,yes
+Hierarchical Ward (k=3),3,0.0,0.173,1.786,0.332,yes (cut the tree)
+DBSCAN (eps=2.28),1,3.0,,,,"no (needs eps, min_samples)"

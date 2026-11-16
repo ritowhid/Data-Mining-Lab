@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model file (recreate by running Lab11_Outliers_and_Ensembles.ipynb)
+models/random_forest.pkl
+
+# Generated at runtime by the app
+outputs/predictions/prediction_log.csv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Zip archives
+*.zip

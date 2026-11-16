@@ -1,0 +1,778 @@
+antecedent,consequent,support,confidence,lift
+Rainfall=Heavy,RainToday=Yes & RainTomorrow=Rain,0.0609,0.5441,5.334
+RainToday=Yes & RainTomorrow=Rain,Rainfall=Heavy,0.0609,0.597,5.334
+Rainfall=Heavy,Humidity3pm=High & RainToday=Yes,0.0711,0.6352,4.9674
+Humidity3pm=High & RainToday=Yes,Rainfall=Heavy,0.0711,0.5559,4.9674
+RainToday=Yes,Rainfall=Heavy,0.1119,0.5056,4.5175
+MaxTemp=Low & Rainfall=Heavy,RainToday=Yes,0.0551,1.0,4.5175
+Humidity3pm=High & Rainfall=Heavy,RainToday=Yes,0.0711,1.0,4.5175
+RainTomorrow=NoRain & Rainfall=Heavy,RainToday=Yes,0.051,1.0,4.5175
+Rainfall=Heavy,RainToday=Yes,0.1119,1.0,4.5175
+RainTomorrow=Rain & Rainfall=Heavy,RainToday=Yes,0.0609,1.0,4.5175
+MaxTemp=Low & RainToday=Yes,Rainfall=Heavy,0.0551,0.4828,4.3136
+Rainfall=Heavy,MaxTemp=Low & RainToday=Yes,0.0551,0.4921,4.3136
+Cloud3pm=Low & MaxTemp=High,Sunshine=High,0.0716,0.6639,3.8592
+Sunshine=High,Cloud3pm=Low & MaxTemp=High,0.0716,0.4161,3.8592
+RainToday=Yes & RainTomorrow=NoRain,Rainfall=Heavy,0.051,0.4275,3.8197
+Rainfall=Heavy,RainToday=Yes & RainTomorrow=NoRain,0.051,0.4559,3.8197
+Sunshine=High,Cloud3pm=Low & Humidity3pm=Low,0.0724,0.4206,3.4623
+Cloud3pm=Low & Humidity3pm=Low,Sunshine=High,0.0724,0.5956,3.4623
+Cloud3pm=Medium & Humidity3pm=High,Sunshine=Low,0.0576,0.5726,3.2096
+Sunshine=High,Cloud3pm=Low & Rainfall=None,0.1017,0.5909,3.1773
+Cloud3pm=Low & Rainfall=None,Sunshine=High,0.1017,0.5466,3.1773
+Sunshine=High,Cloud3pm=Low & RainToday=No,0.108,0.628,3.0133
+Cloud3pm=Low & RainToday=No,Sunshine=High,0.108,0.5184,3.0133
+Cloud3pm=Medium & MaxTemp=Low,Sunshine=Low,0.0543,0.5345,2.9959
+Sunshine=High,Cloud3pm=Low & RainTomorrow=NoRain,0.1115,0.6479,2.9586
+Cloud3pm=Low & RainTomorrow=NoRain,Sunshine=High,0.1115,0.5089,2.9586
+Rainfall=None & Sunshine=High,Cloud3pm=Low,0.1017,0.6872,2.9086
+Cloud3pm=Low,Rainfall=None & Sunshine=High,0.1017,0.4302,2.9086
+Humidity3pm=High & WindGustSpeed=High,RainTomorrow=Rain,0.0607,0.648,2.8842
+RainToday=No & Sunshine=High,Cloud3pm=Low,0.108,0.6805,2.8801
+Cloud3pm=Low,RainToday=No & Sunshine=High,0.108,0.4572,2.8801
+Humidity3pm=Low & Sunshine=High,Cloud3pm=Low,0.0724,0.6776,2.8679
+RainTomorrow=NoRain & Sunshine=High,Cloud3pm=Low,0.1115,0.675,2.8566
+Cloud3pm=Low,RainTomorrow=NoRain & Sunshine=High,0.1115,0.4717,2.8566
+MaxTemp=High & Sunshine=High,Cloud3pm=Low,0.0716,0.6721,2.8444
+Cloud3pm=Low,Sunshine=High,0.1148,0.4857,2.8233
+Sunshine=High,Cloud3pm=Low,0.1148,0.6671,2.8233
+Humidity3pm=High & Pressure3pm=Low,RainTomorrow=Rain,0.0626,0.6306,2.8066
+Humidity3pm=High & RainToday=Yes,RainTomorrow=Rain,0.0794,0.6209,2.7634
+Humidity3pm=High & Sunshine=Low,RainTomorrow=Rain,0.061,0.587,2.6125
+Pressure3pm=Low & Sunshine=High,MaxTemp=High,0.0564,0.8547,2.606
+RainToday=Yes & RainTomorrow=Rain,Humidity3pm=High,0.0794,0.7784,2.5184
+Humidity3pm=High & RainTomorrow=Rain,RainToday=Yes,0.0794,0.5481,2.4762
+MaxTemp=Low & RainTomorrow=Rain,RainToday=Yes,0.0562,0.5464,2.4685
+Rainfall=Heavy,RainTomorrow=Rain,0.0609,0.5441,2.4217
+RainToday=Yes & Rainfall=Heavy,RainTomorrow=Rain,0.0609,0.5441,2.4217
+RainToday=Yes & Sunshine=Low,Humidity3pm=High,0.0517,0.7483,2.4213
+RainTomorrow=Rain & Sunshine=Low,Humidity3pm=High,0.061,0.7446,2.4091
+RainTomorrow=NoRain & Sunshine=Low,Cloud3pm=Medium,0.0639,0.6622,2.4086
+MaxTemp=Low & RainTomorrow=Rain,Humidity3pm=High,0.0764,0.7433,2.405
+Cloud3pm=High,Humidity3pm=High,0.0641,0.7357,2.3803
+Humidity3pm=High & RainTomorrow=Rain,Sunshine=Low,0.061,0.4208,2.3589
+Sunshine=High,Humidity3pm=Low & MaxTemp=High,0.0724,0.4208,2.3513
+Humidity3pm=Low & MaxTemp=High,Sunshine=High,0.0724,0.4045,2.3513
+RainToday=Yes & RainTomorrow=NoRain,Rainfall=Light,0.0683,0.5725,2.3333
+Humidity3pm=Low & Pressure3pm=Low,MaxTemp=High,0.0872,0.7636,2.3283
+RainTomorrow=Rain & Rainfall=Light,Humidity3pm=High,0.0544,0.7117,2.3026
+Cloud3pm=Low & Pressure3pm=Low,MaxTemp=High,0.0547,0.7552,2.3025
+Humidity3pm=High & RainToday=Yes,Sunshine=Low,0.0517,0.4045,2.2672
+Humidity3pm=High & Rainfall=Light,RainToday=Yes,0.0568,0.5017,2.2663
+RainToday=No & Sunshine=Low,Cloud3pm=Medium,0.0673,0.6225,2.2641
+Humidity3pm=High & Sunshine=Low,RainToday=Yes,0.0517,0.4981,2.25
+MaxTemp=Low & WindGustSpeed=Low,Pressure3pm=High,0.088,0.6643,2.2105
+Humidity3pm=High & MaxTemp=Low,RainTomorrow=Rain,0.0764,0.4934,2.1962
+Sunshine=Low,Cloud3pm=Medium,0.1076,0.6032,2.1939
+MaxTemp=Low & RainToday=Yes,RainTomorrow=Rain,0.0562,0.4923,2.1914
+Sunshine=High,MaxTemp=High & Rainfall=None,0.0964,0.5606,2.1658
+Sunshine=High,MaxTemp=High & RainTomorrow=NoRain,0.102,0.5928,2.1514
+Humidity3pm=High & Rainfall=Light,RainTomorrow=Rain,0.0544,0.4804,2.138
+MaxTemp=Low & Sunshine=Low,Cloud3pm=Medium,0.0543,0.5861,2.1318
+MaxTemp=Low & Rainfall=Light,RainToday=Yes,0.059,0.4696,2.1213
+MaxTemp=Low & RainToday=Yes,Rainfall=Light,0.059,0.5172,2.108
+Humidity3pm=High & MaxTemp=Low,RainToday=Yes,0.0721,0.4656,2.1034
+Cloud3pm=Medium & MaxTemp=High,Pressure3pm=Low,0.0559,0.6344,2.0913
+Pressure3pm=Low & Rainfall=None,MaxTemp=High,0.1272,0.6853,2.0894
+Humidity3pm=High,RainTomorrow=Rain,0.1449,0.4687,2.086
+RainTomorrow=Rain,Humidity3pm=High,0.1449,0.6447,2.086
+Pressure3pm=High & Rainfall=Light,MaxTemp=Low,0.0601,0.7007,2.0844
+MaxTemp=High & WindGustSpeed=High,Pressure3pm=Low,0.0615,0.6318,2.0827
+Humidity3pm=High & Pressure3pm=High,MaxTemp=Low,0.0657,0.7001,2.0826
+MaxTemp=High & Sunshine=High,Humidity3pm=Low,0.0724,0.6798,2.0787
+Sunshine=High,MaxTemp=High & RainToday=No,0.1008,0.5862,2.0676
+Humidity3pm=Low & Sunshine=High,MaxTemp=High,0.0724,0.678,2.0672
+RainToday=Yes & Rainfall=Heavy,Humidity3pm=High,0.0711,0.6352,2.0554
+Rainfall=Heavy,Humidity3pm=High,0.0711,0.6352,2.0554
+RainToday=Yes,RainTomorrow=Rain,0.102,0.4608,2.051
+RainTomorrow=Rain,RainToday=Yes,0.102,0.454,2.051
+MaxTemp=Low & Sunshine=Low,Humidity3pm=High,0.0587,0.6337,2.0503
+MaxTemp=Low & RainToday=Yes,Humidity3pm=High,0.0721,0.6319,2.0447
+Sunshine=Low,RainTomorrow=Rain,0.0819,0.4589,2.0426
+Rainfall=None & Sunshine=High,Humidity3pm=Low,0.0976,0.66,2.0182
+Pressure3pm=Low & WindGustSpeed=Medium,MaxTemp=High,0.0654,0.6619,2.0182
+Humidity3pm=High & Sunshine=Low,Cloud3pm=Medium,0.0576,0.5547,2.0175
+Rainfall=Light,RainToday=Yes,0.1094,0.446,2.015
+RainToday=Yes,Rainfall=Light,0.1094,0.4944,2.015
+Sunshine=High,Humidity3pm=Low & Rainfall=None,0.0976,0.5675,2.0109
+Pressure3pm=Low & RainTomorrow=NoRain,MaxTemp=High,0.1327,0.6592,2.0099
+MaxTemp=High,Pressure3pm=Low & RainTomorrow=NoRain,0.1327,0.4047,2.0099
+Pressure3pm=Low & RainTomorrow=Rain,WindGustSpeed=High,0.057,0.5586,2.008
+RainTomorrow=Rain & WindGustSpeed=High,Humidity3pm=High,0.0607,0.6155,1.9915
+Rainfall=None & Sunshine=High,MaxTemp=High,0.0964,0.6519,1.9877
+Pressure3pm=Low & RainTomorrow=Rain,Humidity3pm=High,0.0626,0.6139,1.9863
+Sunshine=High,Humidity3pm=Low & RainTomorrow=NoRain,0.1044,0.6071,1.986
+RainToday=No & Sunshine=High,Humidity3pm=Low,0.1018,0.6413,1.961
+Pressure3pm=Low & RainToday=No,MaxTemp=High,0.1402,0.6402,1.952
+MaxTemp=High,Pressure3pm=Low & RainToday=No,0.1402,0.4276,1.952
+Sunshine=High,Humidity3pm=Low & RainToday=No,0.1018,0.5918,1.9413
+RainToday=No & Sunshine=High,MaxTemp=High,0.1008,0.6352,1.9366
+RainTomorrow=NoRain & Sunshine=High,Humidity3pm=Low,0.1044,0.6324,1.934
+Cloud3pm=Low & Sunshine=High,Humidity3pm=Low,0.0724,0.6305,1.928
+Humidity3pm=Low,MaxTemp=High & Rainfall=None,0.1629,0.4981,1.9243
+MaxTemp=High & Rainfall=None,Humidity3pm=Low,0.1629,0.6293,1.9243
+MaxTemp=Low & RainTomorrow=NoRain,Pressure3pm=High,0.1347,0.577,1.9202
+Pressure3pm=High,MaxTemp=Low & RainTomorrow=NoRain,0.1347,0.4481,1.9202
+Cloud3pm=Low & MaxTemp=High,Humidity3pm=Low,0.0677,0.6275,1.919
+Pressure3pm=Low & WindGustSpeed=High,RainTomorrow=Rain,0.057,0.4303,1.9152
+MaxTemp=High & WindGustSpeed=High,Humidity3pm=Low,0.0607,0.6236,1.9069
+RainTomorrow=Rain & WindGustSpeed=High,Pressure3pm=Low,0.057,0.578,1.9054
+Cloud3pm=Low & Sunshine=High,MaxTemp=High,0.0716,0.6237,1.9016
+Sunshine=High,Humidity3pm=Low,0.1068,0.6207,1.898
+Sunshine=High,MaxTemp=High,0.1065,0.6191,1.8875
+Sunshine=Low,Humidity3pm=High,0.1039,0.5821,1.8835
+RainTomorrow=NoRain & Sunshine=High,MaxTemp=High,0.102,0.6176,1.8831
+Cloud3pm=Medium & Pressure3pm=High,MaxTemp=Low,0.0526,0.6288,1.8706
+Humidity3pm=High,RainToday=Yes,0.1279,0.4138,1.8692
+RainToday=Yes,Humidity3pm=High,0.1279,0.5777,1.8692
+Humidity3pm=Low & WindGustSpeed=Medium,MaxTemp=High,0.0719,0.6072,1.8514
+MaxTemp=Low & Rainfall=None,Pressure3pm=High,0.0846,0.5562,1.8508
+Humidity3pm=Low,MaxTemp=High & RainTomorrow=NoRain,0.1664,0.5088,1.8465
+MaxTemp=High & RainTomorrow=NoRain,Humidity3pm=Low,0.1664,0.6038,1.8465
+MaxTemp=High & RainToday=No,Humidity3pm=Low,0.1709,0.6029,1.8438
+Humidity3pm=Low,MaxTemp=High & RainToday=No,0.1709,0.5227,1.8438
+Humidity3pm=Medium & MaxTemp=Low,Pressure3pm=High,0.0718,0.5517,1.836
+RainTomorrow=NoRain & Rainfall=Light,RainToday=Yes,0.0683,0.4044,1.827
+Humidity3pm=Low & WindGustSpeed=High,MaxTemp=High,0.0607,0.5939,1.8107
+Humidity3pm=High & RainToday=Yes,Rainfall=Light,0.0568,0.4441,1.8098
+MaxTemp=Low & RainToday=No,Pressure3pm=High,0.1188,0.543,1.8071
+Humidity3pm=High & MaxTemp=Low,Rainfall=Light,0.0682,0.4401,1.7938
+Humidity3pm=High & Rainfall=Light,MaxTemp=Low,0.0682,0.6021,1.7911
+Humidity3pm=Low & WindGustSpeed=High,Pressure3pm=Low,0.0554,0.5416,1.7854
+Cloud3pm=Low & Rainfall=None,Humidity3pm=Low,0.1083,0.5821,1.78
+Sunshine=Medium,Cloud3pm=Medium,0.0849,0.4861,1.768
+Humidity3pm=Low & Pressure3pm=Medium,MaxTemp=High,0.0616,0.5794,1.7665
+Humidity3pm=Low & Rainfall=None,MaxTemp=High,0.1629,0.5771,1.7597
+MaxTemp=High,Humidity3pm=Low & Rainfall=None,0.1629,0.4966,1.7597
+MaxTemp=Low & Rainfall=Light,Humidity3pm=High,0.0682,0.5423,1.7548
+MaxTemp=High & Sunshine=High,Pressure3pm=Low,0.0564,0.5295,1.7453
+Humidity3pm=Low & Pressure3pm=Low,WindGustSpeed=High,0.0554,0.4851,1.744
+MaxTemp=High & Pressure3pm=Medium,Humidity3pm=Low,0.0616,0.5691,1.7402
+RainToday=No & RainTomorrow=Rain,Humidity3pm=High,0.0632,0.5364,1.7357
+MaxTemp=High & WindGustSpeed=Medium,Humidity3pm=Low,0.0719,0.5671,1.7341
+Cloud3pm=Medium & Sunshine=Low,Humidity3pm=High,0.0576,0.5353,1.7321
+Cloud3pm=Medium & MaxTemp=Low,Pressure3pm=High,0.0526,0.5172,1.721
+Cloud3pm=Medium & Pressure3pm=Low,MaxTemp=High,0.0559,0.5611,1.7108
+Humidity3pm=Low & RainToday=No,MaxTemp=High,0.1709,0.5607,1.7097
+MaxTemp=High,Humidity3pm=Low & RainToday=No,0.1709,0.5212,1.7097
+Pressure3pm=High & WindGustSpeed=Low,MaxTemp=Low,0.088,0.5744,1.7088
+MaxTemp=High,Pressure3pm=Low,0.1697,0.5174,1.7054
+Pressure3pm=Low,MaxTemp=High,0.1697,0.5593,1.7054
+RainToday=No & Sunshine=Medium,Cloud3pm=Medium,0.0643,0.4674,1.7001
+MaxTemp=High & WindGustSpeed=Medium,Pressure3pm=Low,0.0654,0.5156,1.6997
+Cloud3pm=Low & Humidity3pm=Low,MaxTemp=High,0.0677,0.5569,1.698
+Humidity3pm=Medium & Pressure3pm=High,MaxTemp=Low,0.0718,0.57,1.6956
+Rainfall=None & Sunshine=Medium,Cloud3pm=Medium,0.0516,0.4632,1.6848
+Cloud3pm=Low & RainToday=No,Humidity3pm=Low,0.1147,0.5503,1.6828
+Humidity3pm=High & Sunshine=Low,MaxTemp=Low,0.0587,0.5657,1.6828
+RainToday=Yes & Rainfall=Light,Humidity3pm=High,0.0568,0.5189,1.6789
+Humidity3pm=High & RainToday=Yes,MaxTemp=Low,0.0721,0.5638,1.6772
+Cloud3pm=Low & MaxTemp=High,Pressure3pm=Low,0.0547,0.5077,1.6737
+Humidity3pm=Low,MaxTemp=High,0.179,0.5473,1.6687
+MaxTemp=High,Humidity3pm=Low,0.179,0.5457,1.6687
+RainTomorrow=NoRain & Sunshine=Medium,Cloud3pm=Medium,0.0662,0.4585,1.6677
+Humidity3pm=Medium & WindGustSpeed=Low,Pressure3pm=High,0.0677,0.4994,1.662
+Humidity3pm=Low & RainTomorrow=NoRain,MaxTemp=High,0.1664,0.5443,1.6597
+MaxTemp=High,Humidity3pm=Low & RainTomorrow=NoRain,0.1664,0.5073,1.6597
+Rainfall=None & WindGustSpeed=High,Humidity3pm=Low,0.0836,0.5392,1.649
+Cloud3pm=Low & RainTomorrow=NoRain,Humidity3pm=Low,0.1175,0.5364,1.6402
+RainToday=Yes & RainTomorrow=Rain,MaxTemp=Low,0.0562,0.5507,1.6381
+MaxTemp=High & RainToday=No,Pressure3pm=Low,0.1402,0.4946,1.6304
+Pressure3pm=Low,MaxTemp=High & RainToday=No,0.1402,0.4622,1.6304
+Humidity3pm=High & WindGustSpeed=Low,MaxTemp=Low,0.0578,0.5477,1.6292
+Cloud3pm=Low,Humidity3pm=Low & RainTomorrow=NoRain,0.1175,0.4971,1.6262
+Cloud3pm=Low,Humidity3pm=Low & Rainfall=None,0.1083,0.4582,1.6235
+Pressure3pm=Low,MaxTemp=High & Rainfall=None,0.1272,0.4191,1.6194
+MaxTemp=High & Rainfall=None,Pressure3pm=Low,0.1272,0.4913,1.6194
+Humidity3pm=Low & MaxTemp=High,Pressure3pm=Low,0.0872,0.4871,1.6056
+RainToday=Yes & Rainfall=Light,MaxTemp=Low,0.059,0.5392,1.604
+MaxTemp=Low,Pressure3pm=High,0.1619,0.4815,1.6024
+Pressure3pm=High,MaxTemp=Low,0.1619,0.5387,1.6024
+Pressure3pm=High & RainToday=No,WindGustSpeed=Low,0.1307,0.5466,1.5985
+Pressure3pm=High & Rainfall=None,WindGustSpeed=Low,0.1031,0.5465,1.5982
+Cloud3pm=Low,Humidity3pm=Low & RainToday=No,0.1147,0.4854,1.5923
+MaxTemp=Low & Rainfall=Light,Pressure3pm=High,0.0601,0.4785,1.5922
+RainTomorrow=NoRain & Sunshine=Low,MaxTemp=Low,0.0516,0.5349,1.5913
+MaxTemp=Low & Pressure3pm=High,WindGustSpeed=Low,0.088,0.5438,1.5903
+MaxTemp=High & RainTomorrow=NoRain,Pressure3pm=Low,0.1327,0.4817,1.5877
+Pressure3pm=Low,MaxTemp=High & RainTomorrow=NoRain,0.1327,0.4375,1.5877
+Pressure3pm=High,RainTomorrow=NoRain & WindGustSpeed=Low,0.1387,0.4617,1.5813
+RainTomorrow=NoRain & WindGustSpeed=Low,Pressure3pm=High,0.1387,0.4752,1.5813
+Pressure3pm=Low & Rainfall=None,Humidity3pm=Low,0.0959,0.5167,1.5801
+RainTomorrow=Rain,WindGustSpeed=High,0.0986,0.4388,1.5774
+Humidity3pm=Medium & Pressure3pm=High,WindGustSpeed=Low,0.0677,0.5377,1.5724
+Cloud3pm=Low,Humidity3pm=Low,0.1215,0.5141,1.5722
+MaxTemp=High & Pressure3pm=Low,Humidity3pm=Low,0.0872,0.5137,1.571
+Pressure3pm=Low,WindGustSpeed=High,0.1324,0.4366,1.5693
+WindGustSpeed=High,Pressure3pm=Low,0.1324,0.4761,1.5693
+Humidity3pm=High & RainTomorrow=Rain,MaxTemp=Low,0.0764,0.5275,1.5692
+WindGustSpeed=Low,Pressure3pm=High & RainTomorrow=NoRain,0.1387,0.4057,1.5655
+Pressure3pm=High & RainTomorrow=NoRain,WindGustSpeed=Low,0.1387,0.5353,1.5655
+Rainfall=None & WindGustSpeed=High,Pressure3pm=Low,0.0736,0.4747,1.5648
+Cloud3pm=Low,MaxTemp=High & RainTomorrow=NoRain,0.1011,0.428,1.5532
+Cloud3pm=Low & Rainfall=None,MaxTemp=High,0.0945,0.508,1.5489
+Sunshine=Low,MaxTemp=Low,0.0927,0.5197,1.5459
+MaxTemp=Low,Pressure3pm=High & RainTomorrow=NoRain,0.1347,0.4006,1.5455
+Pressure3pm=High & RainTomorrow=NoRain,MaxTemp=Low,0.1347,0.5195,1.5455
+RainToday=No & WindGustSpeed=Low,Pressure3pm=High,0.1307,0.4643,1.5449
+Pressure3pm=High,RainToday=No & WindGustSpeed=Low,0.1307,0.4348,1.5449
+RainToday=No & Sunshine=Low,Humidity3pm=High,0.0516,0.4774,1.5446
+RainToday=No & WindGustSpeed=High,Pressure3pm=Low,0.0891,0.4684,1.5441
+Pressure3pm=Low & RainTomorrow=NoRain,Humidity3pm=Low,0.101,0.5014,1.5334
+RainToday=Yes,MaxTemp=Low,0.1141,0.5154,1.5332
+Rainfall=Light,MaxTemp=Low,0.1257,0.5122,1.5237
+RainTomorrow=NoRain & WindGustSpeed=High,Humidity3pm=Low,0.0894,0.498,1.523
+MaxTemp=Medium & WindGustSpeed=Low,Pressure3pm=High,0.0544,0.4576,1.5228
+Sunshine=High,RainTomorrow=NoRain & Rainfall=None,0.1433,0.8332,1.514
+Rainfall=None & WindGustSpeed=Medium,Humidity3pm=Low,0.1043,0.4938,1.51
+Humidity3pm=High & RainTomorrow=Rain,WindGustSpeed=High,0.0607,0.4189,1.5059
+Cloud3pm=Medium & Sunshine=Low,MaxTemp=Low,0.0543,0.505,1.5022
+Rainfall=None & WindGustSpeed=Low,Pressure3pm=High,0.1031,0.451,1.5009
+RainTomorrow=Rain,Pressure3pm=Low,0.102,0.4541,1.4968
+Cloud3pm=Low,MaxTemp=High & RainToday=No,0.1001,0.4235,1.4939
+Rainfall=Light,Humidity3pm=High,0.1132,0.4613,1.4927
+Pressure3pm=High,WindGustSpeed=Low,0.1532,0.5099,1.4913
+WindGustSpeed=Low,Pressure3pm=High,0.1532,0.4481,1.4913
+Humidity3pm=High,MaxTemp=Low,0.1549,0.501,1.4905
+MaxTemp=Low,Humidity3pm=High,0.1549,0.4607,1.4905
+RainToday=No & WindGustSpeed=High,Humidity3pm=Low,0.0923,0.4852,1.4838
+Rainfall=None & WindGustSpeed=Medium,MaxTemp=High,0.1027,0.4862,1.4825
+Rainfall=None & WindGustSpeed=High,MaxTemp=High,0.0752,0.4854,1.48
+RainTomorrow=NoRain & Rainfall=Light,MaxTemp=Low,0.084,0.4974,1.4798
+Pressure3pm=High & RainToday=No,MaxTemp=Low,0.1188,0.4971,1.4789
+Humidity3pm=Low,RainTomorrow=NoRain & Rainfall=None,0.2657,0.8124,1.4764
+RainTomorrow=NoRain & Rainfall=None,Humidity3pm=Low,0.2657,0.4828,1.4764
+RainToday=No & Sunshine=High,Rainfall=None,0.1479,0.9317,1.4722
+RainToday=No & RainTomorrow=Rain,Pressure3pm=Low,0.0526,0.4465,1.4718
+RainToday=Yes & Rainfall=Heavy,MaxTemp=Low,0.0551,0.4921,1.464
+Rainfall=Heavy,MaxTemp=Low,0.0551,0.4921,1.464
+Cloud3pm=Low & RainToday=No,MaxTemp=High,0.1001,0.4801,1.4639
+Rainfall=None,Humidity3pm=Low & RainToday=No,0.2822,0.4459,1.4628
+Humidity3pm=Low & RainToday=No,Rainfall=None,0.2822,0.9258,1.4628
+Pressure3pm=Low & RainToday=No,WindGustSpeed=High,0.0891,0.4069,1.4626
+RainToday=No & Rainfall=Light,MaxTemp=Low,0.0667,0.4904,1.459
+RainToday=No & Sunshine=Low,MaxTemp=Low,0.0529,0.4895,1.4561
+Pressure3pm=Low & RainToday=No,Humidity3pm=Low,0.1039,0.4742,1.4501
+Humidity3pm=Low & Sunshine=High,Rainfall=None,0.0976,0.9144,1.4448
+Pressure3pm=Medium & Rainfall=None,Humidity3pm=Low,0.0939,0.4722,1.444
+RainToday=Yes & RainTomorrow=NoRain,MaxTemp=Low,0.0579,0.4853,1.4436
+Rainfall=None,MaxTemp=High & RainToday=No,0.2588,0.409,1.4425
+MaxTemp=High & RainToday=No,Rainfall=None,0.2588,0.9129,1.4425
+Humidity3pm=Low & MaxTemp=High,Rainfall=None,0.1629,0.9101,1.438
+RainTomorrow=NoRain & Sunshine=Medium,Humidity3pm=Medium,0.0702,0.4862,1.4343
+MaxTemp=High & Sunshine=High,Rainfall=None,0.0964,0.9055,1.4308
+RainTomorrow=NoRain & Sunshine=Medium,Pressure3pm=High,0.0621,0.4298,1.4303
+Humidity3pm=High & RainTomorrow=Rain,Pressure3pm=Low,0.0626,0.4324,1.4252
+Humidity3pm=High & RainTomorrow=NoRain,MaxTemp=Low,0.0784,0.4777,1.4211
+Pressure3pm=Low & WindGustSpeed=High,MaxTemp=High,0.0615,0.4645,1.4163
+Humidity3pm=High & MaxTemp=Low,Pressure3pm=High,0.0657,0.4243,1.412
+MaxTemp=Low & WindGustSpeed=Low,Humidity3pm=High,0.0578,0.4363,1.4117
+Humidity3pm=Low & WindGustSpeed=Low,Rainfall=None,0.0859,0.8933,1.4115
+MaxTemp=Low & Rainfall=None,WindGustSpeed=Low,0.0734,0.4825,1.4109
+Cloud3pm=Low & RainToday=No,Rainfall=None,0.186,0.8924,1.41
+Cloud3pm=Low & Humidity3pm=Low,Rainfall=None,0.1083,0.8912,1.4082
+Cloud3pm=Low & RainTomorrow=NoRain,MaxTemp=High,0.1011,0.4618,1.408
+MaxTemp=Medium & Pressure3pm=High,WindGustSpeed=Low,0.0544,0.4809,1.4063
+Humidity3pm=Low & Pressure3pm=High,Rainfall=None,0.0678,0.8886,1.404
+Cloud3pm=Low & Sunshine=High,Rainfall=None,0.1017,0.8858,1.3997
+Sunshine=Medium,Humidity3pm=Medium & RainTomorrow=NoRain,0.0702,0.4019,1.3994
+Humidity3pm=Low & Pressure3pm=Medium,Rainfall=None,0.0939,0.8835,1.396
+Sunshine=Medium,Humidity3pm=Medium,0.0827,0.4731,1.3959
+Humidity3pm=Low & WindGustSpeed=Medium,Rainfall=None,0.1043,0.881,1.3921
+Cloud3pm=Low,MaxTemp=High,0.1078,0.4563,1.3912
+Pressure3pm=Medium & Rainfall=None,MaxTemp=High,0.0906,0.4558,1.3897
+Sunshine=High & WindGustSpeed=Medium,Rainfall=None,0.0609,0.8778,1.387
+MaxTemp=Low & RainTomorrow=NoRain,Humidity3pm=Medium,0.1097,0.47,1.3865
+RainTomorrow=NoRain & WindGustSpeed=High,Pressure3pm=Low,0.0755,0.4201,1.3849
+Cloud3pm=Low & MaxTemp=High,Rainfall=None,0.0945,0.8764,1.3848
+Pressure3pm=Medium & Sunshine=High,Rainfall=None,0.0568,0.8729,1.3792
+MaxTemp=Low & RainToday=No,WindGustSpeed=Low,0.1031,0.4711,1.3777
+Humidity3pm=Low & RainTomorrow=NoRain,Rainfall=None,0.2657,0.8691,1.3733
+Rainfall=None,Humidity3pm=Low & RainTomorrow=NoRain,0.2657,0.4198,1.3733
+RainToday=No & Sunshine=Medium,Humidity3pm=Medium,0.064,0.4653,1.3728
+RainTomorrow=NoRain & Sunshine=High,Rainfall=None,0.1433,0.8679,1.3714
+Sunshine=High,RainToday=No & RainTomorrow=NoRain,0.1533,0.8914,1.3695
+MaxTemp=Low & RainTomorrow=NoRain,WindGustSpeed=Low,0.1092,0.468,1.3685
+Humidity3pm=Low,Rainfall=None,0.2822,0.863,1.3637
+Humidity3pm=Low,RainToday=No & Rainfall=None,0.2822,0.863,1.3637
+Rainfall=None,Humidity3pm=Low,0.2822,0.4459,1.3637
+RainToday=No & Rainfall=None,Humidity3pm=Low,0.2822,0.4459,1.3637
+RainTomorrow=Rain,MaxTemp=Low,0.1028,0.4575,1.3611
+Pressure3pm=Low & Sunshine=High,Rainfall=None,0.0568,0.8612,1.3608
+Cloud3pm=Low,RainTomorrow=NoRain & Rainfall=None,0.1769,0.7487,1.3606
+Humidity3pm=High & RainToday=No,MaxTemp=Low,0.0813,0.457,1.3594
+RainToday=No & WindGustSpeed=Medium,Humidity3pm=Low,0.1112,0.4444,1.3589
+Sunshine=High,Rainfall=None,0.1479,0.8599,1.3587
+Sunshine=High,RainToday=No & Rainfall=None,0.1479,0.8599,1.3587
+RainTomorrow=NoRain & WindGustSpeed=Medium,Humidity3pm=Low,0.1137,0.4442,1.3583
+RainTomorrow=NoRain & Rainfall=Light,Pressure3pm=High,0.0689,0.4079,1.3572
+RainToday=No & WindGustSpeed=Medium,MaxTemp=High,0.1114,0.4451,1.357
+RainToday=No & Sunshine=Medium,Pressure3pm=High,0.056,0.4071,1.3548
+Humidity3pm=Medium & RainTomorrow=NoRain,Pressure3pm=High,0.1169,0.4069,1.3542
+MaxTemp=Low & Rainfall=None,Humidity3pm=Medium,0.0696,0.4575,1.3498
+RainToday=No & RainTomorrow=NoRain,Humidity3pm=Low,0.2864,0.4399,1.3453
+Humidity3pm=Low,RainToday=No & RainTomorrow=NoRain,0.2864,0.8757,1.3453
+RainToday=No & Rainfall=Light,Humidity3pm=High,0.0564,0.415,1.3429
+Pressure3pm=Low & RainToday=No,Rainfall=None,0.1855,0.8471,1.3385
+Rainfall=None,RainToday=No & RainTomorrow=NoRain,0.5503,0.8695,1.3358
+RainToday=No & RainTomorrow=NoRain,Rainfall=None,0.5503,0.8454,1.3358
+Pressure3pm=High & Rainfall=None,MaxTemp=Low,0.0846,0.4487,1.3348
+RainToday=No & WindGustSpeed=Medium,Rainfall=None,0.2113,0.8441,1.3338
+Pressure3pm=Medium & RainToday=No,Rainfall=None,0.1988,0.8436,1.333
+MaxTemp=High & RainTomorrow=NoRain,Rainfall=None,0.2322,0.8427,1.3315
+Pressure3pm=High & RainTomorrow=NoRain,Humidity3pm=Medium,0.1169,0.4509,1.3303
+Humidity3pm=Low & Pressure3pm=Low,Rainfall=None,0.0959,0.8399,1.3271
+RainToday=No & WindGustSpeed=High,MaxTemp=High,0.0828,0.435,1.3262
+RainTomorrow=NoRain & WindGustSpeed=Medium,MaxTemp=High,0.1113,0.4348,1.3256
+Cloud3pm=Medium & Humidity3pm=Low,Rainfall=None,0.0564,0.8388,1.3254
+MaxTemp=High & Pressure3pm=Medium,Rainfall=None,0.0906,0.8376,1.3235
+MaxTemp=Medium & RainToday=No,Rainfall=None,0.2204,0.8325,1.3154
+Humidity3pm=Low & MaxTemp=Medium,Rainfall=None,0.0868,0.8315,1.3139
+MaxTemp=Low & Pressure3pm=High,Humidity3pm=High,0.0657,0.4059,1.3134
+MaxTemp=Low & Pressure3pm=High,Humidity3pm=Medium,0.0718,0.4436,1.3088
+Pressure3pm=High & Rainfall=None,MaxTemp=Medium,0.0822,0.4358,1.3064
+Rainfall=None & Sunshine=High,WindGustSpeed=Medium,0.0609,0.4117,1.3062
+RainTomorrow=NoRain & Rainfall=Light,Humidity3pm=Medium,0.0748,0.4425,1.3055
+Pressure3pm=High & WindGustSpeed=Low,Humidity3pm=Medium,0.0677,0.442,1.3041
+Rainfall=None & Sunshine=Medium,RainToday=No,0.1115,1.0,1.3007
+Pressure3pm=Low & Rainfall=None,RainToday=No,0.1855,1.0,1.3007
+Cloud3pm=Low & Rainfall=None,RainToday=No,0.186,1.0,1.3007
+Rainfall=None & WindGustSpeed=Low,RainToday=No,0.2286,1.0,1.3007
+Cloud3pm=Medium & Rainfall=None,RainToday=No,0.1529,1.0,1.3007
+Rainfall=None & WindGustSpeed=High,RainToday=No,0.155,1.0,1.3007
+Humidity3pm=High & Rainfall=None,RainToday=No,0.1215,1.0,1.3007
+MaxTemp=High & Rainfall=None,RainToday=No,0.2588,1.0,1.3007
+Pressure3pm=Medium & Rainfall=None,RainToday=No,0.1988,1.0,1.3007
+Rainfall=None,RainToday=No,0.6329,1.0,1.3007
+Humidity3pm=Low & Rainfall=None,RainToday=No,0.2822,1.0,1.3007
+MaxTemp=Medium & Rainfall=None,RainToday=No,0.2204,1.0,1.3007
+Humidity3pm=Medium & Rainfall=None,RainToday=No,0.2146,1.0,1.3007
+MaxTemp=Low & Rainfall=None,RainToday=No,0.1522,1.0,1.3007
+Rainfall=None & Sunshine=High,RainToday=No,0.1479,1.0,1.3007
+RainToday=No,Rainfall=None,0.6329,0.8232,1.3007
+Pressure3pm=High & Rainfall=None,RainToday=No,0.1886,1.0,1.3007
+Rainfall=None & Sunshine=Low,RainToday=No,0.0747,1.0,1.3007
+Rainfall=None & WindGustSpeed=Medium,RainToday=No,0.2113,1.0,1.3007
+RainTomorrow=NoRain & Rainfall=None,RainToday=No,0.5503,1.0,1.3007
+RainTomorrow=Rain & Rainfall=None,RainToday=No,0.0826,1.0,1.3007
+RainToday=No,RainTomorrow=NoRain & Rainfall=None,0.5503,0.7158,1.3007
+Pressure3pm=Medium & RainToday=No,Humidity3pm=Low,0.1001,0.4249,1.2993
+Pressure3pm=Medium & RainTomorrow=NoRain,Humidity3pm=Low,0.1016,0.4248,1.2992
+MaxTemp=Low & RainToday=No,Humidity3pm=Medium,0.096,0.4388,1.2946
+Humidity3pm=Low & WindGustSpeed=High,Rainfall=None,0.0836,0.8172,1.2913
+RainToday=No & Sunshine=High,WindGustSpeed=Medium,0.0646,0.4069,1.2911
+RainTomorrow=NoRain & Sunshine=High,WindGustSpeed=Medium,0.0672,0.4069,1.291
+Cloud3pm=Low & WindGustSpeed=Medium,Rainfall=None,0.067,0.8167,1.2905
+Humidity3pm=Medium & MaxTemp=Low,WindGustSpeed=Low,0.0573,0.4403,1.2875
+RainToday=No & WindGustSpeed=High,Rainfall=None,0.155,0.8145,1.287
+MaxTemp=High,RainTomorrow=NoRain & Rainfall=None,0.2322,0.708,1.2866
+RainTomorrow=NoRain & Rainfall=None,MaxTemp=High,0.2322,0.422,1.2866
+Pressure3pm=High & RainToday=No,Humidity3pm=Medium,0.104,0.4352,1.2841
+RainToday=No & WindGustSpeed=Low,Rainfall=None,0.2286,0.812,1.2831
+MaxTemp=High & RainTomorrow=NoRain,WindGustSpeed=Medium,0.1113,0.4037,1.281
+RainToday=No & Sunshine=Medium,Rainfall=None,0.1115,0.8104,1.2804
+MaxTemp=High & WindGustSpeed=Medium,Rainfall=None,0.1027,0.8101,1.2801
+Cloud3pm=Low,RainToday=No & RainTomorrow=NoRain,0.1969,0.8331,1.2799
+Sunshine=High,WindGustSpeed=Medium,0.0694,0.4033,1.2796
+Pressure3pm=Low & WindGustSpeed=High,Humidity3pm=Low,0.0554,0.4182,1.2787
+Pressure3pm=High & Rainfall=None,Humidity3pm=Medium,0.0817,0.4332,1.2782
+Cloud3pm=Low & RainTomorrow=NoRain,Rainfall=None,0.1769,0.8078,1.2765
+MaxTemp=Low & WindGustSpeed=Low,Humidity3pm=Medium,0.0573,0.4324,1.2757
+Humidity3pm=Medium & Rainfall=None,WindGustSpeed=Low,0.0936,0.4362,1.2755
+Humidity3pm=Low & MaxTemp=High,WindGustSpeed=Medium,0.0719,0.4018,1.2749
+Pressure3pm=Medium & RainToday=No,MaxTemp=High,0.0982,0.4165,1.27
+Humidity3pm=Low & Pressure3pm=High,RainTomorrow=NoRain,0.075,0.9827,1.2675
+Humidity3pm=Medium & RainTomorrow=NoRain,WindGustSpeed=Low,0.1244,0.433,1.2663
+Humidity3pm=Medium & RainToday=No,WindGustSpeed=Low,0.1162,0.4329,1.2658
+Humidity3pm=Medium & RainToday=No,Rainfall=None,0.2146,0.7993,1.263
+Humidity3pm=Low & Sunshine=High,RainTomorrow=NoRain,0.1044,0.9781,1.2616
+Cloud3pm=Low & Pressure3pm=Medium,Rainfall=None,0.0644,0.7977,1.2604
+Pressure3pm=Medium & Sunshine=High,RainTomorrow=NoRain,0.0635,0.9762,1.2591
+Cloud3pm=Low & Pressure3pm=Low,Rainfall=None,0.0577,0.796,1.2578
+Cloud3pm=Medium & RainTomorrow=NoRain,Humidity3pm=Medium,0.0841,0.4261,1.2571
+Humidity3pm=Medium & WindGustSpeed=Low,MaxTemp=Low,0.0573,0.4225,1.2568
+RainTomorrow=NoRain & WindGustSpeed=Low,Humidity3pm=Medium,0.1244,0.4259,1.2565
+Cloud3pm=Low & WindGustSpeed=Low,Rainfall=None,0.0655,0.7949,1.256
+Humidity3pm=High & RainTomorrow=NoRain,WindGustSpeed=Low,0.0705,0.4291,1.2547
+Cloud3pm=Low & Sunshine=High,RainTomorrow=NoRain,0.1115,0.9712,1.2527
+Humidity3pm=Low & WindGustSpeed=Low,RainTomorrow=NoRain,0.0933,0.97,1.251
+Pressure3pm=Medium & RainTomorrow=NoRain,MaxTemp=High,0.0982,0.4103,1.251
+Rainfall=None & Sunshine=High,RainTomorrow=NoRain,0.1433,0.9689,1.2497
+Sunshine=High & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0672,0.9685,1.2492
+Cloud3pm=Low & Humidity3pm=Low,RainTomorrow=NoRain,0.1175,0.9669,1.2471
+RainToday=No & Rainfall=None,MaxTemp=High,0.2588,0.409,1.247
+MaxTemp=High,RainToday=No & Rainfall=None,0.2588,0.7892,1.247
+MaxTemp=High,Rainfall=None,0.2588,0.7892,1.247
+Rainfall=None,MaxTemp=High,0.2588,0.409,1.247
+Pressure3pm=High & RainToday=No,Rainfall=None,0.1886,0.7891,1.2468
+RainToday=No & Sunshine=High,RainTomorrow=NoRain,0.1533,0.9659,1.2458
+MaxTemp=Medium & Sunshine=High,RainTomorrow=NoRain,0.0513,0.9657,1.2456
+Humidity3pm=Low & WindGustSpeed=Low,RainToday=No,0.0921,0.9576,1.2455
+Cloud3pm=Low,RainToday=No & Rainfall=None,0.186,0.7871,1.2438
+Cloud3pm=Low,Rainfall=None,0.186,0.7871,1.2438
+RainTomorrow=NoRain & WindGustSpeed=High,MaxTemp=High,0.0732,0.4075,1.2426
+Humidity3pm=Low & MaxTemp=High,RainToday=No,0.1709,0.9552,1.2424
+Humidity3pm=Low & Pressure3pm=High,RainToday=No,0.0728,0.9541,1.241
+Humidity3pm=Low & Sunshine=High,RainToday=No,0.1018,0.9535,1.2403
+Sunshine=High,RainTomorrow=NoRain,0.1651,0.9599,1.2381
+Humidity3pm=Low & WindGustSpeed=Medium,RainTomorrow=NoRain,0.1137,0.9598,1.2379
+MaxTemp=High & WindGustSpeed=Low,Rainfall=None,0.0708,0.7832,1.2376
+Cloud3pm=Low & Pressure3pm=High,RainTomorrow=NoRain,0.0723,0.9593,1.2373
+Pressure3pm=High,Humidity3pm=Medium,0.126,0.4192,1.2369
+RainToday=Yes & RainTomorrow=NoRain,Humidity3pm=Medium,0.05,0.4192,1.2367
+MaxTemp=High & Sunshine=High,RainTomorrow=NoRain,0.102,0.9577,1.2352
+Cloud3pm=Medium & RainToday=No,Rainfall=None,0.1529,0.7812,1.2343
+Humidity3pm=Low & Pressure3pm=Medium,RainTomorrow=NoRain,0.1016,0.9564,1.2335
+MaxTemp=High & Sunshine=High,RainToday=No,0.1008,0.9469,1.2317
+Cloud3pm=Low & Humidity3pm=Low,RainToday=No,0.1147,0.9442,1.2281
+WindGustSpeed=Medium,MaxTemp=High,0.1268,0.4024,1.2268
+Cloud3pm=Low & Rainfall=None,RainTomorrow=NoRain,0.1769,0.9512,1.2268
+Cloud3pm=Low & WindGustSpeed=Low,RainTomorrow=NoRain,0.0783,0.9507,1.2263
+Humidity3pm=Low & Pressure3pm=Medium,RainToday=No,0.1001,0.9423,1.2257
+Cloud3pm=Low & Sunshine=High,RainToday=No,0.108,0.9414,1.2246
+Humidity3pm=Low & WindGustSpeed=Medium,RainToday=No,0.1112,0.9392,1.2217
+Cloud3pm=Low & Pressure3pm=High,Rainfall=None,0.0582,0.7725,1.2207
+MaxTemp=High & WindGustSpeed=High,Rainfall=None,0.0752,0.7724,1.2205
+Humidity3pm=Low & RainTomorrow=NoRain,RainToday=No,0.2864,0.9368,1.2185
+Cloud3pm=Low & RainToday=No,RainTomorrow=NoRain,0.1969,0.9445,1.2182
+RainToday=No & WindGustSpeed=Low,Humidity3pm=Medium,0.1162,0.4128,1.218
+Cloud3pm=Low & MaxTemp=Medium,Rainfall=None,0.0613,0.7698,1.2163
+Humidity3pm=Low & Rainfall=None,RainTomorrow=NoRain,0.2657,0.9414,1.2142
+Cloud3pm=Low & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0772,0.9414,1.2142
+Humidity3pm=Low & MaxTemp=Medium,RainTomorrow=NoRain,0.0982,0.9406,1.2131
+Humidity3pm=Low,RainToday=No,0.3049,0.9322,1.2126
+Cloud3pm=Low & Pressure3pm=Medium,RainTomorrow=NoRain,0.0759,0.94,1.2124
+Humidity3pm=Low & RainToday=No,RainTomorrow=NoRain,0.2864,0.9393,1.2115
+Sunshine=High & WindGustSpeed=Medium,RainToday=No,0.0646,0.9312,1.2112
+Pressure3pm=High & RainToday=No,MaxTemp=Medium,0.0966,0.4039,1.2109
+Pressure3pm=Medium & Sunshine=High,RainToday=No,0.0605,0.9304,1.2103
+Cloud3pm=Low & MaxTemp=High,RainTomorrow=NoRain,0.1011,0.938,1.2098
+Rainfall=None & WindGustSpeed=Low,Humidity3pm=Medium,0.0936,0.4095,1.2081
+RainTomorrow=NoRain & Sunshine=High,RainToday=No,0.1533,0.9286,1.2079
+Cloud3pm=Low & MaxTemp=High,RainToday=No,0.1001,0.9282,1.2074
+Humidity3pm=Low,RainTomorrow=NoRain,0.3057,0.9348,1.2057
+Pressure3pm=High & Rainfall=None,RainTomorrow=NoRain,0.1762,0.9342,1.2049
+Sunshine=High,RainToday=No,0.1588,0.9229,1.2004
+Humidity3pm=Low & MaxTemp=High,RainTomorrow=NoRain,0.1664,0.9297,1.1992
+Pressure3pm=Low & Sunshine=High,RainTomorrow=NoRain,0.0613,0.9288,1.1979
+Humidity3pm=Medium & Pressure3pm=High,RainTomorrow=NoRain,0.1169,0.9276,1.1964
+Humidity3pm=Low & MaxTemp=Medium,RainToday=No,0.096,0.9196,1.1962
+Cloud3pm=Low,RainTomorrow=NoRain,0.219,0.9268,1.1954
+Cloud3pm=Low & MaxTemp=Medium,RainTomorrow=NoRain,0.0738,0.9267,1.1952
+Cloud3pm=Medium & Humidity3pm=Low,RainToday=No,0.0616,0.9156,1.1909
+MaxTemp=Medium & RainTomorrow=NoRain,Humidity3pm=Medium,0.1068,0.4036,1.1906
+Pressure3pm=Low & Sunshine=High,RainToday=No,0.0603,0.9139,1.1888
+Pressure3pm=High & Sunshine=Medium,RainTomorrow=NoRain,0.0621,0.9196,1.1861
+MaxTemp=High & Pressure3pm=Low,Rainfall=None,0.1272,0.7494,1.1841
+Humidity3pm=Low & Pressure3pm=Low,RainToday=No,0.1039,0.9099,1.1835
+MaxTemp=High & RainTomorrow=NoRain,RainToday=No,0.2505,0.9092,1.1826
+Humidity3pm=Medium & WindGustSpeed=Low,RainTomorrow=NoRain,0.1244,0.9168,1.1825
+Pressure3pm=High & RainToday=No,RainTomorrow=NoRain,0.2191,0.9165,1.1821
+Cloud3pm=Medium & RainToday=No,Humidity3pm=Medium,0.0784,0.4006,1.1819
+MaxTemp=High & Pressure3pm=Medium,RainToday=No,0.0982,0.9074,1.1802
+Rainfall=None & WindGustSpeed=Low,RainTomorrow=NoRain,0.2089,0.9139,1.1787
+Humidity3pm=Low & WindGustSpeed=High,RainToday=No,0.0923,0.9028,1.1743
+Cloud3pm=Low & Humidity3pm=Medium,RainTomorrow=NoRain,0.0802,0.91,1.1738
+MaxTemp=High,RainToday=No & RainTomorrow=NoRain,0.2505,0.7639,1.1735
+Cloud3pm=Low & WindGustSpeed=Low,RainToday=No,0.0741,0.9003,1.171
+Sunshine=Medium & WindGustSpeed=Low,RainTomorrow=NoRain,0.0553,0.9074,1.1704
+Humidity3pm=Medium,WindGustSpeed=Low,0.1356,0.4001,1.1702
+MaxTemp=High & Pressure3pm=Medium,RainTomorrow=NoRain,0.0982,0.9072,1.1702
+Cloud3pm=Low & RainTomorrow=NoRain,RainToday=No,0.1969,0.8989,1.1693
+Cloud3pm=Low & WindGustSpeed=Medium,RainToday=No,0.0737,0.8987,1.1689
+Pressure3pm=High & WindGustSpeed=Low,RainTomorrow=NoRain,0.1387,0.9054,1.1678
+RainTomorrow=NoRain & WindGustSpeed=Medium,Rainfall=None,0.1881,0.735,1.1614
+Cloud3pm=Low & Pressure3pm=High,RainToday=No,0.0672,0.8916,1.1597
+Pressure3pm=Medium & RainTomorrow=NoRain,Rainfall=None,0.1756,0.7338,1.1594
+Cloud3pm=Low & Sunshine=Medium,RainTomorrow=NoRain,0.0572,0.8977,1.1579
+Pressure3pm=Low & RainTomorrow=NoRain,Rainfall=None,0.1475,0.7324,1.1572
+MaxTemp=High & Rainfall=None,RainTomorrow=NoRain,0.2322,0.8972,1.1572
+RainToday=No & WindGustSpeed=Low,RainTomorrow=NoRain,0.2524,0.8968,1.1567
+Cloud3pm=Low & Pressure3pm=Medium,RainToday=No,0.0716,0.8866,1.1533
+Humidity3pm=Medium & MaxTemp=High,Rainfall=None,0.0613,0.7272,1.149
+MaxTemp=Medium & Pressure3pm=High,Rainfall=None,0.0822,0.7269,1.1487
+Rainfall=None & WindGustSpeed=Medium,RainTomorrow=NoRain,0.1881,0.8902,1.1482
+MaxTemp=High & WindGustSpeed=Low,RainTomorrow=NoRain,0.0805,0.8902,1.1481
+Cloud3pm=Low,RainToday=No,0.2084,0.8821,1.1474
+MaxTemp=Medium & Pressure3pm=High,RainTomorrow=NoRain,0.1006,0.8894,1.1471
+MaxTemp=High & WindGustSpeed=Medium,RainToday=No,0.1114,0.8785,1.1427
+Humidity3pm=Medium & Rainfall=None,RainTomorrow=NoRain,0.19,0.8857,1.1423
+MaxTemp=Medium & RainTomorrow=NoRain,Rainfall=None,0.1912,0.7228,1.1421
+Humidity3pm=Low & Pressure3pm=Low,RainTomorrow=NoRain,0.101,0.8845,1.1408
+MaxTemp=High & RainToday=No,RainTomorrow=NoRain,0.2505,0.8837,1.1397
+Pressure3pm=Medium & Rainfall=None,RainTomorrow=NoRain,0.1756,0.8829,1.1387
+Cloud3pm=Medium & Humidity3pm=Low,RainTomorrow=NoRain,0.0593,0.8818,1.1373
+Cloud3pm=Low & MaxTemp=Medium,RainToday=No,0.0695,0.8729,1.1354
+Cloud3pm=Low & Pressure3pm=Low,RainTomorrow=NoRain,0.0638,0.8796,1.1345
+WindGustSpeed=Low,RainToday=No & RainTomorrow=NoRain,0.2524,0.7382,1.134
+MaxTemp=High & WindGustSpeed=Medium,RainTomorrow=NoRain,0.1113,0.8773,1.1315
+Humidity3pm=Medium & RainToday=No,RainTomorrow=NoRain,0.2353,0.8766,1.1306
+RainTomorrow=NoRain & WindGustSpeed=Low,Rainfall=None,0.2089,0.7154,1.1304
+Rainfall=None & Sunshine=Medium,RainTomorrow=NoRain,0.0975,0.8748,1.1283
+Humidity3pm=Low & WindGustSpeed=High,RainTomorrow=NoRain,0.0894,0.8748,1.1283
+Cloud3pm=Low & Pressure3pm=Low,RainToday=No,0.0629,0.8674,1.1283
+MaxTemp=High & WindGustSpeed=Low,RainToday=No,0.0782,0.865,1.1252
+RainTomorrow=NoRain & WindGustSpeed=Low,RainToday=No,0.2524,0.8645,1.1245
+MaxTemp=High,RainToday=No,0.2835,0.8644,1.1244
+RainTomorrow=NoRain,Rainfall=None,0.5503,0.7098,1.1215
+RainToday=No & Rainfall=None,RainTomorrow=NoRain,0.5503,0.8695,1.1215
+Rainfall=None,RainTomorrow=NoRain,0.5503,0.8695,1.1215
+RainTomorrow=NoRain,RainToday=No & Rainfall=None,0.5503,0.7098,1.1215
+RainToday=No & WindGustSpeed=Medium,RainTomorrow=NoRain,0.2176,0.8693,1.1212
+Pressure3pm=High,RainToday=No & RainTomorrow=NoRain,0.2191,0.7291,1.12
+MaxTemp=Medium & WindGustSpeed=Low,Rainfall=None,0.0842,0.7084,1.1193
+MaxTemp=Medium & Rainfall=None,RainTomorrow=NoRain,0.1912,0.8675,1.1189
+Cloud3pm=Low & Humidity3pm=Medium,Rainfall=None,0.0624,0.7079,1.1185
+Humidity3pm=Medium & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0919,0.8662,1.1172
+Humidity3pm=Medium & WindGustSpeed=Low,RainToday=No,0.1162,0.8567,1.1144
+Sunshine=Medium & WindGustSpeed=Low,RainToday=No,0.0522,0.8561,1.1135
+RainToday=No & Sunshine=Medium,RainTomorrow=NoRain,0.1187,0.8631,1.1133
+Pressure3pm=High,RainTomorrow=NoRain,0.2592,0.8625,1.1124
+MaxTemp=Medium & Pressure3pm=High,RainToday=No,0.0966,0.8539,1.1107
+WindGustSpeed=Low,RainTomorrow=NoRain & Rainfall=None,0.2089,0.6108,1.11
+Humidity3pm=Medium & MaxTemp=Medium,RainTomorrow=NoRain,0.1068,0.86,1.1092
+Pressure3pm=High & WindGustSpeed=Low,RainToday=No,0.1307,0.8527,1.1092
+Pressure3pm=Medium & WindGustSpeed=Medium,Rainfall=None,0.0758,0.7017,1.1088
+MaxTemp=Medium & WindGustSpeed=Low,RainTomorrow=NoRain,0.1021,0.8593,1.1083
+Pressure3pm=Medium & RainToday=No,RainTomorrow=NoRain,0.2024,0.8587,1.1076
+Pressure3pm=High & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0744,0.8586,1.1075
+RainToday=No & RainTomorrow=Rain,Rainfall=None,0.0826,0.7006,1.1069
+RainTomorrow=NoRain & WindGustSpeed=Medium,RainToday=No,0.2176,0.8503,1.106
+MaxTemp=High & WindGustSpeed=High,RainToday=No,0.0828,0.8498,1.1054
+MaxTemp=Medium & RainTomorrow=NoRain,RainToday=No,0.2248,0.8498,1.1054
+Humidity3pm=Medium & Pressure3pm=Medium,RainTomorrow=NoRain,0.0874,0.8548,1.1026
+WindGustSpeed=Low,RainTomorrow=NoRain,0.292,0.8538,1.1013
+Pressure3pm=Medium & WindGustSpeed=Low,Rainfall=None,0.0685,0.6966,1.1007
+Pressure3pm=Medium & RainTomorrow=NoRain,RainToday=No,0.2024,0.846,1.1004
+Pressure3pm=High & RainTomorrow=NoRain,RainToday=No,0.2191,0.8453,1.0995
+MaxTemp=Low & RainToday=No,Rainfall=None,0.1522,0.6954,1.0988
+Humidity3pm=Medium & Sunshine=Medium,RainTomorrow=NoRain,0.0702,0.8494,1.0955
+MaxTemp=Medium & RainToday=No,RainTomorrow=NoRain,0.2248,0.849,1.0951
+MaxTemp=Medium & WindGustSpeed=Low,RainToday=No,0.1,0.8414,1.0945
+MaxTemp=Medium & Sunshine=Medium,RainTomorrow=NoRain,0.0538,0.8482,1.094
+Cloud3pm=Low & Humidity3pm=Medium,RainToday=No,0.074,0.8403,1.093
+Humidity3pm=Medium,RainTomorrow=NoRain,0.2872,0.8472,1.0928
+RainToday=No & Sunshine=Low,Rainfall=None,0.0747,0.6915,1.0927
+RainTomorrow=NoRain,RainToday=No,0.6509,0.8395,1.092
+RainToday=No,RainTomorrow=NoRain,0.6509,0.8467,1.092
+Humidity3pm=Medium & WindGustSpeed=Low,Rainfall=None,0.0936,0.69,1.0903
+Pressure3pm=Medium & WindGustSpeed=Low,RainTomorrow=NoRain,0.0831,0.8449,1.0897
+Humidity3pm=Medium & MaxTemp=Low,RainTomorrow=NoRain,0.1097,0.8426,1.0868
+Cloud3pm=Medium & MaxTemp=High,Rainfall=None,0.0606,0.6878,1.0868
+Humidity3pm=Medium & MaxTemp=High,RainToday=No,0.0703,0.8347,1.0857
+WindGustSpeed=Medium,RainTomorrow=NoRain & Rainfall=None,0.1881,0.5968,1.0845
+Cloud3pm=Low & Sunshine=Medium,RainToday=No,0.0531,0.8333,1.0839
+MaxTemp=High,RainTomorrow=NoRain,0.2756,0.8402,1.0837
+Pressure3pm=High & Sunshine=Medium,RainToday=No,0.056,0.8299,1.0795
+MaxTemp=Medium & Sunshine=Medium,RainToday=No,0.0527,0.8298,1.0793
+Humidity3pm=High & RainToday=No,Rainfall=None,0.1215,0.683,1.0792
+MaxTemp=Low & Sunshine=Medium,RainTomorrow=NoRain,0.0516,0.8367,1.0792
+Humidity3pm=Medium & MaxTemp=High,RainTomorrow=NoRain,0.0704,0.836,1.0783
+Pressure3pm=Low & WindGustSpeed=Medium,Rainfall=None,0.0673,0.6811,1.0762
+Pressure3pm=Low & RainTomorrow=NoRain,RainToday=No,0.1664,0.8265,1.075
+MaxTemp=High & Pressure3pm=Low,RainToday=No,0.1402,0.8264,1.0749
+Pressure3pm=High & RainTomorrow=NoRain,Rainfall=None,0.1762,0.6799,1.0743
+Humidity3pm=Medium & Pressure3pm=High,RainToday=No,0.104,0.8258,1.0742
+Pressure3pm=Medium & WindGustSpeed=Medium,RainTomorrow=NoRain,0.09,0.8328,1.0742
+MaxTemp=Low & Pressure3pm=High,RainTomorrow=NoRain,0.1347,0.8318,1.0729
+MaxTemp=Medium & WindGustSpeed=Medium,Rainfall=None,0.0705,0.6789,1.0728
+Pressure3pm=Medium & WindGustSpeed=Low,RainToday=No,0.081,0.8238,1.0716
+WindGustSpeed=Low,RainToday=No,0.2815,0.8231,1.0706
+RainTomorrow=NoRain & WindGustSpeed=High,Rainfall=None,0.1216,0.6772,1.07
+RainTomorrow=NoRain & Sunshine=Medium,RainToday=No,0.1187,0.8223,1.0696
+Cloud3pm=Medium & Pressure3pm=High,RainTomorrow=NoRain,0.0693,0.8289,1.0691
+Pressure3pm=Medium,RainTomorrow=NoRain & Rainfall=None,0.1756,0.5881,1.0687
+RainTomorrow=NoRain & Sunshine=Medium,Rainfall=None,0.0975,0.6754,1.0671
+Humidity3pm=Medium,RainToday=No & RainTomorrow=NoRain,0.2353,0.6943,1.0666
+Sunshine=Medium,RainTomorrow=NoRain,0.1444,0.8266,1.0662
+Humidity3pm=Medium & MaxTemp=Medium,RainToday=No,0.1018,0.8196,1.0661
+Pressure3pm=Medium & WindGustSpeed=Medium,RainToday=No,0.0885,0.8195,1.0659
+Humidity3pm=Medium & RainTomorrow=NoRain,RainToday=No,0.2353,0.8194,1.0659
+Pressure3pm=High,RainTomorrow=NoRain & Rainfall=None,0.1762,0.5864,1.0656
+MaxTemp=Low & Rainfall=None,RainTomorrow=NoRain,0.1255,0.825,1.0641
+Pressure3pm=High & WindGustSpeed=Low,Rainfall=None,0.1031,0.6727,1.0629
+MaxTemp=Low & WindGustSpeed=Low,RainTomorrow=NoRain,0.1092,0.8241,1.0629
+Humidity3pm=Medium & MaxTemp=Medium,Rainfall=None,0.0834,0.6717,1.0613
+WindGustSpeed=Medium,RainToday=No & RainTomorrow=NoRain,0.2176,0.6904,1.0606
+WindGustSpeed=Medium,RainToday=No & Rainfall=None,0.2113,0.6704,1.0593
+WindGustSpeed=Medium,Rainfall=None,0.2113,0.6704,1.0593
+MaxTemp=Medium & Pressure3pm=Medium,Rainfall=None,0.0773,0.6703,1.0592
+WindGustSpeed=Low,Rainfall=None,0.2286,0.6684,1.0561
+WindGustSpeed=Low,RainToday=No & Rainfall=None,0.2286,0.6684,1.0561
+MaxTemp=Medium & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0849,0.817,1.0537
+Humidity3pm=Medium & Rainfall=Light,RainTomorrow=NoRain,0.0748,0.8168,1.0535
+Pressure3pm=Medium,Rainfall=None,0.1988,0.6661,1.0526
+Pressure3pm=Medium,RainToday=No & Rainfall=None,0.1988,0.6661,1.0526
+Cloud3pm=Medium & WindGustSpeed=Low,RainTomorrow=NoRain,0.0674,0.8146,1.0506
+MaxTemp=Medium & WindGustSpeed=Medium,RainToday=No,0.0839,0.8075,1.0504
+Humidity3pm=Medium & WindGustSpeed=Medium,RainToday=No,0.0856,0.8062,1.0486
+WindGustSpeed=Medium,RainTomorrow=NoRain,0.2559,0.8119,1.0472
+Cloud3pm=Medium & Rainfall=None,RainTomorrow=NoRain,0.124,0.811,1.046
+Humidity3pm=Medium & RainTomorrow=NoRain,Rainfall=None,0.19,0.6618,1.0457
+Sunshine=Medium,RainToday=No & RainTomorrow=NoRain,0.1187,0.6797,1.0443
+MaxTemp=Medium,RainToday=No & Rainfall=None,0.2204,0.6609,1.0442
+MaxTemp=Medium,Rainfall=None,0.2204,0.6609,1.0442
+MaxTemp=Medium & Pressure3pm=Medium,RainToday=No,0.0925,0.8022,1.0435
+MaxTemp=Medium & Pressure3pm=Medium,RainTomorrow=NoRain,0.0932,0.8084,1.0427
+MaxTemp=Medium,RainTomorrow=NoRain & Rainfall=None,0.1912,0.5733,1.0418
+Pressure3pm=Medium,RainToday=No & RainTomorrow=NoRain,0.2024,0.6781,1.0417
+Pressure3pm=High & Rainfall=Light,RainTomorrow=NoRain,0.0689,0.803,1.0357
+MaxTemp=Medium,RainToday=No & RainTomorrow=NoRain,0.2248,0.674,1.0355
+RainTomorrow=NoRain & WindGustSpeed=High,RainToday=No,0.1429,0.7958,1.0352
+Pressure3pm=High,RainToday=No,0.239,0.7955,1.0347
+Humidity3pm=Medium & WindGustSpeed=Medium,Rainfall=None,0.0695,0.6548,1.0347
+Pressure3pm=Medium,RainTomorrow=NoRain,0.2392,0.8015,1.0338
+WindGustSpeed=Medium,RainToday=No,0.2503,0.7942,1.033
+MaxTemp=Medium,RainToday=No,0.2648,0.7939,1.0326
+Humidity3pm=Medium,RainToday=No,0.2685,0.792,1.0302
+Humidity3pm=Medium & Pressure3pm=Medium,RainToday=No,0.0809,0.7914,1.0293
+Pressure3pm=Medium,RainToday=No,0.2357,0.7896,1.0271
+MaxTemp=Low & RainToday=No,RainTomorrow=NoRain,0.1741,0.7955,1.0261
+Pressure3pm=Low & Rainfall=None,RainTomorrow=NoRain,0.1475,0.7947,1.0251
+Humidity3pm=Medium & Pressure3pm=High,Rainfall=None,0.0817,0.6487,1.0249
+Sunshine=Medium,RainToday=No,0.1376,0.7875,1.0244
+MaxTemp=Medium,RainTomorrow=NoRain,0.2646,0.7932,1.023
+Pressure3pm=High & WindGustSpeed=Medium,RainToday=No,0.068,0.7851,1.0212
+Cloud3pm=Medium & MaxTemp=High,RainToday=No,0.0691,0.7845,1.0204
+Humidity3pm=Medium,RainTomorrow=NoRain & Rainfall=None,0.19,0.5607,1.0189
+Cloud3pm=Medium & Humidity3pm=Medium,RainTomorrow=NoRain,0.0841,0.7898,1.0187
+Humidity3pm=Medium & Pressure3pm=Medium,Rainfall=None,0.0659,0.6441,1.0178
+Cloud3pm=Medium & RainTomorrow=NoRain,RainToday=No,0.1543,0.7819,1.017
+Cloud3pm=Medium & RainToday=No,RainTomorrow=NoRain,0.1543,0.7884,1.0168
+Sunshine=Medium,RainTomorrow=NoRain & Rainfall=None,0.0975,0.5583,1.0145
+Rainfall=None & WindGustSpeed=High,RainTomorrow=NoRain,0.1216,0.7849,1.0123
+MaxTemp=Low & WindGustSpeed=Low,RainToday=No,0.1031,0.778,1.012
+Cloud3pm=Medium & WindGustSpeed=Low,RainToday=No,0.0643,0.7771,1.0108
+Rainfall=Light & WindGustSpeed=Low,RainTomorrow=NoRain,0.0665,0.7826,1.0094
+MaxTemp=High & Pressure3pm=Low,RainTomorrow=NoRain,0.1327,0.7822,1.0089
+Sunshine=Medium,Rainfall=None,0.1115,0.6382,1.0084
+Sunshine=Medium,RainToday=No & Rainfall=None,0.1115,0.6382,1.0084
+Humidity3pm=Medium & Sunshine=Medium,RainToday=No,0.064,0.7745,1.0074
+Pressure3pm=Low & WindGustSpeed=Medium,RainToday=No,0.0765,0.7742,1.007
+Cloud3pm=Medium & Sunshine=Medium,RainTomorrow=NoRain,0.0662,0.7797,1.0057
+Humidity3pm=Medium,Rainfall=None,0.2146,0.6331,1.0003
+Humidity3pm=Medium,RainToday=No & Rainfall=None,0.2146,0.6331,1.0003
+Cloud3pm=Medium & RainTomorrow=NoRain,Rainfall=None,0.124,0.6283,0.9928
+Pressure3pm=High,RainToday=No & Rainfall=None,0.1886,0.6277,0.9918
+Pressure3pm=High,Rainfall=None,0.1886,0.6277,0.9918
+Cloud3pm=Medium & Sunshine=Medium,RainToday=No,0.0643,0.7572,0.985
+Pressure3pm=High & WindGustSpeed=Medium,Rainfall=None,0.054,0.6233,0.9849
+Pressure3pm=Low & RainToday=No,RainTomorrow=NoRain,0.1664,0.7597,0.9799
+Cloud3pm=Medium & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0639,0.7571,0.9765
+MaxTemp=Low & RainTomorrow=NoRain,RainToday=No,0.1741,0.746,0.9704
+MaxTemp=High & WindGustSpeed=High,RainTomorrow=NoRain,0.0732,0.7517,0.9695
+RainToday=No & WindGustSpeed=High,RainTomorrow=NoRain,0.1429,0.7513,0.969
+Pressure3pm=Low,RainToday=No & Rainfall=None,0.1855,0.6116,0.9664
+Pressure3pm=Low,Rainfall=None,0.1855,0.6116,0.9664
+Pressure3pm=Low & WindGustSpeed=Medium,RainTomorrow=NoRain,0.074,0.7493,0.9664
+Cloud3pm=Medium & MaxTemp=Medium,RainToday=No,0.063,0.7426,0.966
+Cloud3pm=Medium & Pressure3pm=High,RainToday=No,0.062,0.7418,0.9649
+Cloud3pm=Medium & Pressure3pm=Medium,RainToday=No,0.0617,0.7401,0.9627
+Cloud3pm=Medium & Sunshine=Medium,Rainfall=None,0.0516,0.6081,0.9609
+Humidity3pm=Medium & RainToday=Yes,RainTomorrow=NoRain,0.05,0.7441,0.9597
+Humidity3pm=Medium & MaxTemp=Low,RainToday=No,0.096,0.7378,0.9597
+Cloud3pm=Medium & Humidity3pm=Medium,RainToday=No,0.0784,0.7365,0.958
+Cloud3pm=Medium & WindGustSpeed=Medium,RainToday=No,0.062,0.7344,0.9552
+Humidity3pm=Medium & Pressure3pm=Low,RainToday=No,0.0608,0.7343,0.9552
+MaxTemp=Low & Pressure3pm=High,RainToday=No,0.1188,0.7342,0.9549
+RainToday=No & Rainfall=Light,RainTomorrow=NoRain,0.1006,0.7403,0.9549
+Cloud3pm=Medium & Pressure3pm=Medium,RainTomorrow=NoRain,0.0616,0.7389,0.953
+Cloud3pm=Medium & MaxTemp=High,RainTomorrow=NoRain,0.0649,0.7366,0.95
+Cloud3pm=Medium & MaxTemp=Medium,RainTomorrow=NoRain,0.0619,0.7306,0.9424
+Cloud3pm=Medium & MaxTemp=Medium,Rainfall=None,0.0504,0.5949,0.94
+Pressure3pm=Low,RainToday=No,0.219,0.722,0.9392
+RainTomorrow=NoRain & Sunshine=Low,RainToday=No,0.0695,0.7205,0.9372
+Pressure3pm=Medium & WindGustSpeed=High,RainToday=No,0.0575,0.7148,0.9297
+MaxTemp=Medium & WindGustSpeed=High,RainToday=No,0.059,0.712,0.9261
+Cloud3pm=Medium,RainToday=No,0.1957,0.7117,0.9258
+Cloud3pm=Medium,RainTomorrow=NoRain,0.1973,0.7176,0.9256
+Rainfall=Light & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0509,0.7167,0.9244
+MaxTemp=Medium & Rainfall=Light,RainTomorrow=NoRain,0.0545,0.7155,0.9228
+Pressure3pm=Medium & WindGustSpeed=High,RainTomorrow=NoRain,0.0573,0.7113,0.9175
+Humidity3pm=Medium & Pressure3pm=Low,RainTomorrow=NoRain,0.0588,0.7108,0.9168
+MaxTemp=Low & WindGustSpeed=Medium,RainTomorrow=NoRain,0.0597,0.7076,0.9126
+Humidity3pm=Medium & WindGustSpeed=High,RainTomorrow=NoRain,0.0554,0.7047,0.9088
+Humidity3pm=High & RainTomorrow=NoRain,RainToday=No,0.1147,0.6986,0.9087
+MaxTemp=Low,RainTomorrow=NoRain,0.2334,0.6942,0.8954
+Cloud3pm=Medium & MaxTemp=Low,RainTomorrow=NoRain,0.0701,0.6899,0.8898
+Cloud3pm=Medium & Humidity3pm=Medium,Rainfall=None,0.0599,0.5631,0.8898
+WindGustSpeed=High,RainToday=No,0.1902,0.6839,0.8896
+Rainfall=Light,RainTomorrow=NoRain,0.169,0.6886,0.8881
+Pressure3pm=Low,RainTomorrow=NoRain & Rainfall=None,0.1475,0.4861,0.8833
+WindGustSpeed=High,Rainfall=None,0.155,0.557,0.8801
+WindGustSpeed=High,RainToday=No & Rainfall=None,0.155,0.557,0.8801
+Cloud3pm=Medium,Rainfall=None,0.1529,0.556,0.8785
+Cloud3pm=Medium,RainToday=No & Rainfall=None,0.1529,0.556,0.8785
+Pressure3pm=Low & WindGustSpeed=High,Rainfall=None,0.0736,0.5554,0.8776
+Humidity3pm=High & Pressure3pm=High,RainTomorrow=NoRain,0.0638,0.6796,0.8765
+MaxTemp=Low & WindGustSpeed=Low,Rainfall=None,0.0734,0.554,0.8754
+Pressure3pm=Low & WindGustSpeed=High,RainToday=No,0.0891,0.6729,0.8753
+Humidity3pm=High & Rainfall=None,RainTomorrow=NoRain,0.0821,0.6755,0.8712
+MaxTemp=Medium & WindGustSpeed=High,RainTomorrow=NoRain,0.0559,0.6752,0.8708
+Humidity3pm=Medium & WindGustSpeed=High,RainToday=No,0.0524,0.6663,0.8667
+Cloud3pm=Medium & Pressure3pm=Low,RainToday=No,0.0663,0.6657,0.8659
+MaxTemp=Low & Rainfall=Light,RainTomorrow=NoRain,0.084,0.6688,0.8626
+Cloud3pm=Medium,RainToday=No & RainTomorrow=NoRain,0.1543,0.5611,0.862
+Humidity3pm=High & WindGustSpeed=Low,RainTomorrow=NoRain,0.0705,0.6673,0.8607
+Humidity3pm=High & WindGustSpeed=Low,RainToday=No,0.0698,0.6608,0.8595
+Pressure3pm=Low,RainTomorrow=NoRain,0.2014,0.6637,0.856
+Cloud3pm=Medium & Rainfall=Light,RainTomorrow=NoRain,0.0542,0.6627,0.8548
+MaxTemp=Low & RainTomorrow=NoRain,Rainfall=None,0.1255,0.538,0.8501
+Cloud3pm=Medium & Pressure3pm=Low,Rainfall=None,0.0536,0.5379,0.85
+MaxTemp=Low,RainToday=No,0.2188,0.651,0.8468
+MaxTemp=Low & WindGustSpeed=Medium,RainToday=No,0.0549,0.6508,0.8466
+Humidity3pm=Medium & MaxTemp=Low,Rainfall=None,0.0696,0.5349,0.8453
+Pressure3pm=Low,RainToday=No & RainTomorrow=NoRain,0.1664,0.5485,0.8427
+Cloud3pm=Medium & WindGustSpeed=High,RainToday=No,0.0552,0.6423,0.8355
+WindGustSpeed=High,RainTomorrow=NoRain,0.1796,0.6456,0.8327
+Humidity3pm=High & RainToday=No,RainTomorrow=NoRain,0.1147,0.6447,0.8315
+RainToday=No & Sunshine=Low,RainTomorrow=NoRain,0.0695,0.6438,0.8303
+MaxTemp=Low & Pressure3pm=High,Rainfall=None,0.0846,0.5229,0.8262
+Humidity3pm=High & Pressure3pm=High,RainToday=No,0.0594,0.6324,0.8225
+Cloud3pm=Medium,RainTomorrow=NoRain & Rainfall=None,0.124,0.4509,0.8194
+Humidity3pm=High & MaxTemp=Medium,RainToday=No,0.0617,0.6287,0.8178
+Cloud3pm=Medium & Sunshine=Low,RainToday=No,0.0673,0.625,0.8129
+Cloud3pm=Medium & MaxTemp=Low,RainToday=No,0.0633,0.6224,0.8096
+Rainfall=Light & WindGustSpeed=Low,RainToday=No,0.0529,0.6224,0.8096
+RainToday=Yes & Rainfall=Light,RainTomorrow=NoRain,0.0683,0.6244,0.8053
+MaxTemp=Low,RainToday=No & RainTomorrow=NoRain,0.1741,0.5179,0.7956
+WindGustSpeed=High,RainTomorrow=NoRain & Rainfall=None,0.1216,0.4372,0.7944
+Humidity3pm=High & RainTomorrow=NoRain,Rainfall=None,0.0821,0.5,0.79
+WindGustSpeed=High,RainToday=No & RainTomorrow=NoRain,0.1429,0.5138,0.7893
+Sunshine=Low,RainToday=No,0.108,0.6056,0.7877
+Cloud3pm=Medium & Pressure3pm=Low,RainTomorrow=NoRain,0.0605,0.6079,0.7841
+Humidity3pm=High & Pressure3pm=Medium,RainToday=No,0.0519,0.6017,0.7826
+RainTomorrow=NoRain & Rainfall=Light,RainToday=No,0.1006,0.5956,0.7747
+Cloud3pm=Medium & Sunshine=Low,RainTomorrow=NoRain,0.0639,0.594,0.7662
+Cloud3pm=Medium & WindGustSpeed=High,RainTomorrow=NoRain,0.0511,0.594,0.7661
+Humidity3pm=Medium & Rainfall=Light,RainToday=No,0.0539,0.5886,0.7656
+Pressure3pm=High & Rainfall=Light,RainToday=No,0.0504,0.5875,0.7642
+Humidity3pm=High,RainToday=No,0.178,0.5758,0.7489
+MaxTemp=Low & Sunshine=Low,RainToday=No,0.0529,0.5704,0.7419
+Pressure3pm=Low & WindGustSpeed=High,RainTomorrow=NoRain,0.0755,0.5697,0.7348
+Rainfall=Light,RainToday=No,0.1359,0.554,0.7206
+MaxTemp=Low & Sunshine=Low,RainTomorrow=NoRain,0.0516,0.557,0.7184
+MaxTemp=Low,Rainfall=None,0.1522,0.4527,0.7153
+MaxTemp=Low,RainToday=No & Rainfall=None,0.1522,0.4527,0.7153
+Cloud3pm=Medium & Humidity3pm=High,RainToday=No,0.0552,0.549,0.7141
+Humidity3pm=High & MaxTemp=Medium,RainTomorrow=NoRain,0.0543,0.553,0.7133
+Sunshine=Low,RainTomorrow=NoRain,0.0965,0.5411,0.6979
+RainToday=Yes,RainTomorrow=NoRain,0.1194,0.5392,0.6954
+MaxTemp=Low & Rainfall=Light,RainToday=No,0.0667,0.5304,0.69
+Humidity3pm=High,RainTomorrow=NoRain,0.1642,0.5313,0.6853
+Cloud3pm=Medium & Humidity3pm=High,RainTomorrow=NoRain,0.0534,0.5313,0.6852
+Humidity3pm=High & MaxTemp=Low,RainToday=No,0.0813,0.5251,0.6831
+RainTomorrow=Rain,RainToday=No,0.1179,0.5246,0.6824
+Pressure3pm=Low & RainTomorrow=Rain,RainToday=No,0.0526,0.5159,0.671
+Humidity3pm=High & Rainfall=Light,RainTomorrow=NoRain,0.0588,0.5196,0.6702
+MaxTemp=Low & WindGustSpeed=High,RainTomorrow=NoRain,0.0504,0.515,0.6643
+Sunshine=Low,RainToday=No & Rainfall=None,0.0747,0.4188,0.6617
+Sunshine=Low,Rainfall=None,0.0747,0.4188,0.6617
+MaxTemp=Low & RainToday=Yes,RainTomorrow=NoRain,0.0579,0.5077,0.6548
+Humidity3pm=High & MaxTemp=Low,RainTomorrow=NoRain,0.0784,0.5066,0.6534
+Humidity3pm=High & Rainfall=Light,RainToday=No,0.0564,0.4983,0.6482
+Humidity3pm=High & Sunshine=Low,RainToday=No,0.0516,0.4966,0.646
+Rainfall=Light,RainToday=No & RainTomorrow=NoRain,0.1006,0.4101,0.63
+Rainfall=Heavy,RainTomorrow=NoRain,0.051,0.4559,0.588
+RainToday=Yes & Rainfall=Heavy,RainTomorrow=NoRain,0.051,0.4559,0.588
+Humidity3pm=High & RainTomorrow=Rain,RainToday=No,0.0632,0.4365,0.5678

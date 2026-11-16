@@ -1,0 +1,5 @@
+linkage,cophenetic corr.,silhouette,cluster sizes
+ward,0.417,0.173,"[1546, 944, 1510]"
+complete,0.442,0.148,"[1179, 313, 2508]"
+average,0.619,0.403,"[3986, 13, 1]"
+single,0.538,0.304,"[3998, 1, 1]"
